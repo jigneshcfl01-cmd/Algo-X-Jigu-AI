@@ -1,0 +1,12 @@
+{
+  "paperTrading": true,
+  "realTrading": false,
+  "telegram": false,
+  "ai": false,
+  "marketplace": false,
+  "whiteLabel": true,
+  "scanner": true,
+  "broker": true,
+  "marketData": true
+}
+

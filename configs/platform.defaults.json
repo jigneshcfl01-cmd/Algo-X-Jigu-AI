@@ -1,0 +1,13 @@
+{
+  "marketProvider": "angel_one",
+  "orderProvider": "dhan",
+  "tradingMode": "paper",
+  "leverage": 5,
+  "capitalSplit": [50, 50],
+  "defaultWatchlist": "nifty500",
+  "defaultStrategies": ["breakout1", "emapullback"],
+  "orderType": "market",
+  "productType": "intraday",
+  "autoSquareOff": "15:15"
+}
+
